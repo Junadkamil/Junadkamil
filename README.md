@@ -20,4 +20,4 @@ Starting out as a data analyst with Python, Pandas and scikit-learn, and buildin
 Python • Pandas • NumPy • scikit-learn • FastAPI • JavaScript • Git
 
 ## Contact
-[kamiljunaid82@gmail.com]
+kamiljunaid82@gmail.com
