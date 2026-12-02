@@ -1,6 +1,6 @@
-# Junaid Kamil | Aspiring Data Analyst → AI Developer
+# Junad Kamil | Aspiring Data Analyst → AI Developer
 
-Starting out as a data analyst with Python, Pandas and scikit-learn, and building toward AI development with APIs and browser tools. Based in [Garissa, Kenya].
+Starting out as a data analyst with Python, Pandas and scikit-learn, and building toward AI development with APIs and browser tools. Based in Garissa, Kenya.
 
 ## What I Build
 - Data analysis in Python with Pandas and NumPy: filtering, groupby and report generation
